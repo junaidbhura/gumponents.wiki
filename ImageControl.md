@@ -9,6 +9,7 @@ import { ImageControl } = gumponents.components;
 	label="Choose image"
 	selectLabel="Choose image"
 	removeLabel="Remove this image"
+	size="thumbnail"
 	value={ file ? parsedFile.id : null }
 	onChange={ ( image, media ) => setAttributes( { image: image ? JSON.stringify( { id: image.id, url: image.src } ) : null } ) }
 />
@@ -40,6 +41,13 @@ The label for the select button.
 #### removeLabel
 
 The label for the remove button.
+
+* Type: `String`
+* Required: No
+
+#### size
+
+The thumbnail size name of the image.
 
 * Type: `String`
 * Required: No

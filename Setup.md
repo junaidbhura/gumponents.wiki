@@ -1,5 +1,3 @@
-# Setup
-
 Download and install this plugin. That's it! 🎉
 
 ## Add Gumponents as a dependency

@@ -72,7 +72,10 @@ The value can be either the attachment ID or the original object returned as a v
 
 #### onChange
 
-A function that receives the values of the control.
+A function that receives the values of the control. This function has two parameters:
+
+1. An image object which can be saved as is in the attribute, and can be used in conjunction with the `<Img />` component to build an `img` tag.
+1. The entire media object, which can be used for other miscellaneous reasons.
 
 * Type: `Function`
 * Required: Yes

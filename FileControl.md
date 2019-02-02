@@ -5,12 +5,23 @@
 ```js
 import { FileControl } = gumponents.components;
 
+...
+
+attributes: {
+	file: {
+		type: 'object',
+		default: null,
+	},
+},
+
+...
+
 <FileControl
 	label="Choose file"
 	selectLabel="Choose video"
 	removeLabel="Remove this video"
-	onChange={ file => setAttributes( { file: file ? JSON.stringify( { id: file.id, name: file.filename } ) : null } ) }
-	value={ id }
+	onChange={ file => setAttributes( { file: file ? { id: file.id, name: file.filename } : null } ) }
+	value={ file ? file.id : null }
 />
 ```
 

@@ -11,7 +11,8 @@ import { SelectImage } = gumponents.components;
 
 attributes: {
 	image: {
-		type: 'string',
+		type: 'object',
+		default: null,
 	},
 },
 
@@ -27,11 +28,11 @@ attributes: {
 
 ## Props
 
-#### value
+#### image
 
-The selected image ID for this control.
+The original saved image object attribute.
 
-* Type: `Array`
+* Type: `Object`
 * Required: Yes
 
 #### size
@@ -50,7 +51,7 @@ Placeholder text value.
 
 #### onChange
 
-A function that receives the values of the control.
+A function that receives the values of the control. It returns an object, which needs to be saved as is. This object can also be used in conjunction with the `<Img />` component.
 
 * Type: `Function`
 * Required: Yes

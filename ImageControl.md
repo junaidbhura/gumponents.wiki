@@ -5,13 +5,24 @@
 ```js
 import { ImageControl } = gumponents.components;
 
+...
+
+attributes: {
+	image: {
+		type: 'object',
+		default: null,
+	},
+},
+
+...
+
 <ImageControl
 	label="Choose image"
 	selectLabel="Choose image"
 	removeLabel="Remove this image"
 	size="thumbnail"
-	value={ file ? parsedFile.id : null }
-	onChange={ ( image, media ) => setAttributes( { image: image ? JSON.stringify( { id: image.id, url: image.src } ) : null } ) }
+	value={ image }
+	onChange={ ( image, media ) => setAttributes( { image } ) }
 />
 ```
 
@@ -54,9 +65,9 @@ The thumbnail size name of the image.
 
 #### value
 
-The selected file ID for this control.
+The value can be either the attachment ID or the original object returned as a value by this control. If only the attachment ID is passed, it performs an API call to get the image's details. If the whole object is passed, it saves the API call, making it more performant.
 
-* Type: `Array`
+* Type: `Int` | `Object`
 * Required: Yes
 
 #### onChange

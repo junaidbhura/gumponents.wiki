@@ -19,6 +19,7 @@ attributes: {
 
 <SelectImage
 	image={ image }
+	placeholder="Choose an image"
 	size="full"
 	onChange={ image => setAttributes( { image } ) }
 />
@@ -36,6 +37,13 @@ The selected image ID for this control.
 #### size
 
 The thumbnail size name of the image.
+
+* Type: `String`
+* Required: No
+
+#### placeholder
+
+Placeholder text value.
 
 * Type: `String`
 * Required: No

@@ -5,4 +5,5 @@
 	* [FileControl](FileControl)
 	* [ImageControl](ImageControl)
 	* [SelectImage](SelectImage)
+	* [Img](Img)
 1. [Data Store](Data-Store)

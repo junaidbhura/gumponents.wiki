@@ -6,4 +6,5 @@
 	* [ImageControl](ImageControl)
 	* [SelectImage](SelectImage)
 	* [Img](Img)
+	* [Figure](Figure)
 1. [Data Store](Data-Store)

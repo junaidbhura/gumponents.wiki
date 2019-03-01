@@ -22,7 +22,10 @@ attributes: {
 	image={ image }
 	placeholder="Choose an image"
 	size="full"
-	onChange={ image => setAttributes( { image } ) }
+	onChange={ ( image, media ) => {
+		setAttributes( { image: null } ); // The block editor doesn't update objects correctly? 🤷‍♂️
+		setAttributes( { image } );
+	} }
 />
 ```
 

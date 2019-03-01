@@ -53,8 +53,10 @@ Placeholder text value.
 * Required: No
 
 #### onChange
+A function that receives the values of the control. This function has two parameters:
 
-A function that receives the values of the control. It returns an object, which needs to be saved as is. This object can also be used in conjunction with the `<Img />` component.
+1. An image object which can be saved as is in the attribute, and can be used in conjunction with the `<Img />` component to build an `img` tag.
+1. The entire media object, which can be used for other miscellaneous reasons.
 
 * Type: `Function`
 * Required: Yes

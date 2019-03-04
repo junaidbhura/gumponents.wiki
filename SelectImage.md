@@ -26,6 +26,7 @@ attributes: {
 		setAttributes( { image: null } ); // The block editor doesn't update objects correctly? 🤷‍♂️
 		setAttributes( { image } );
 	} }
+	showCaption={ true }
 />
 ```
 
@@ -50,6 +51,13 @@ The thumbnail size name of the image.
 Placeholder text value.
 
 * Type: `String`
+* Required: No
+
+#### showCaption
+
+Show or hide a caption input below the image.
+
+* Type: `Boolean`
 * Required: No
 
 #### onChange

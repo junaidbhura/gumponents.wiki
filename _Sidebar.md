@@ -3,6 +3,7 @@
 	* [PostRelationshipControl](PostRelationshipControl)
 	* [TaxonomyRelationshipControl](TaxonomyRelationshipControl)
 	* [MultiSelectControl](MultiSelectControl)
+	* [LinkControl](LinkControl)
 	* [FileControl](FileControl)
 	* [ImageControl](ImageControl)
 	* [SelectImage](SelectImage)

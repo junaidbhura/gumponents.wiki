@@ -6,6 +6,7 @@
 	* [LinkControl](LinkControl)
 	* [FileControl](FileControl)
 	* [ImageControl](ImageControl)
+	* [GalleryControl](GalleryControl)
 	* [SelectImage](SelectImage)
 	* [Img](Img)
 	* [Figure](Figure)

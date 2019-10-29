@@ -94,6 +94,10 @@ This filter is used to query the `WP_Query` args before they are executed for th
 
 If the `filter` property is used, then that gets appended to this, to create a custom filter name. For example if the value of the `filter` property was `people_meta`, the available filter would be `gumponents_posts_relationship_query_people_meta`
 
+#### `gumponents_posts_relationship_query_search_title`
+
+This filter is used to turn searching the title on or off.
+
 #### `gumponents_posts_relationship_results`
 
 This filter is used to customize results before they are passed on to this control.

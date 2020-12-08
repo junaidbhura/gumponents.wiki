@@ -2,6 +2,7 @@
 1. Components
 	* [PostRelationshipControl](PostRelationshipControl)
 	* [TaxonomyRelationshipControl](TaxonomyRelationshipControl)
+	* [ColorPaletteControl](ColorPaletteControl)
 	* [MultiSelectControl](MultiSelectControl)
 	* [LinkControl](LinkControl)
 	* [FileControl](FileControl)

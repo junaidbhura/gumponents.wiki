@@ -57,3 +57,18 @@ A function that receives the values of the control. The return value is an objec
 
 * Type: `Function`
 * Required: Yes
+
+
+#### colors
+
+Pass in custom colors. If this isn't passed, it defaults to the global custom colors.
+
+* Type: `Array`
+* Required: No
+
+#### disableCustomColors
+
+Defaults to the global value. Pass in a boolean value to override this behavior.
+
+* Type: `Boolean`
+* Required: No

@@ -50,7 +50,7 @@ A function that receives the values of the control. The return value is an objec
 
 ```js
 {
-    color: #ffffff,
+    color: '#ffffff',
     slug: 'white',
 }
 ```

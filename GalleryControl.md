@@ -8,7 +8,7 @@ import { GalleryControl } = gumponents.components;
 ...
 
 attributes: {
-	image: {
+	gallery: {
 		type: 'array',
 		default: [],
 	},
@@ -19,7 +19,7 @@ attributes: {
 <GalleryControl
 	size="medium"
 	onSelect={ ( gallery, media ) => {
-		setAttributes( { gallery: null } ); // The block editor doesn't update arrays correctly? 🤷‍♂️
+		setAttributes( { gallery: [] } ); // The block editor doesn't update arrays correctly? 🤷‍♂️
 		setAttributes( { gallery } );
 	} }
 	value={ attributes.gallery }

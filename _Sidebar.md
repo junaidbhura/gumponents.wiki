@@ -8,6 +8,7 @@
 	* [FileControl](FileControl)
 	* [ImageControl](ImageControl)
 	* [GalleryControl](GalleryControl)
+	* [LinkButton](LinkButton)
 	* [SelectImage](SelectImage)
 	* [Img](Img)
 	* [Figure](Figure)

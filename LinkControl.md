@@ -53,3 +53,11 @@ A function that receives the link object value of the control.
 
 * Type: `Function`
 * Required: Yes
+
+#### modalTitle
+
+Change the title of the URL modal.
+
+* Type: `String`
+* Required: no
+* Default: `URL`

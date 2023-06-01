@@ -30,6 +30,20 @@ The help text for the control.
 * Type: `String`
 * Required: No
 
+#### searchApiPath
+
+A path to a WordPress REST API endpoint, excluding `wp-json/`. A `POST` request is sent to this endpoint with a string: `query`. It contains the search query the user has typed into the search box. This value may be empty, in which case, it is recommended to still return results so the initial render can contain some results. See "REST API Values" below.
+
+* Type: `String`
+* Required: Yes
+
+#### getItemsApiPath
+
+A path to a WordPress REST API endpoint, excluding `wp-json/`. A `POST` request is sent to this endpoint with an array: `items`. It contains the values (IDs) that the user has selected. Return a list of values that match these IDs. See "REST API Values" below.
+
+* Type: `String`
+* Required: Yes
+
 #### buttonLabel
 
 The label for the select button.
